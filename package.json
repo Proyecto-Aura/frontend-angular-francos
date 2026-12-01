@@ -14,20 +14,20 @@
     "node": "^24.15.0"
   },
   "dependencies": {
-    "@angular/cdk": "^22.2.3",
-    "@angular/common": "^22.0.0",
-    "@angular/compiler": "^22.0.0",
-    "@angular/core": "^22.0.0",
-    "@angular/forms": "^22.0.0",
-    "@angular/platform-browser": "^22.0.0",
-    "@angular/router": "^22.0.0",
-    "@lucide/angular": "^1.44.0",
-    "@tailwindcss/postcss": "^4.3.3",
-    "chart.js": "^4.5.1",
-    "postcss": "^8.5.26",
+    "@angular/cdk": "^22.3.0",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@lucide/angular": "^1.82.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "chart.js": "^4.6.2",
+    "postcss": "^8.5.34",
     "rxjs": "~7.8.0",
     "tailwindcss": "^4.3.3",
-    "tslib": "^2.3.0"
+    "tslib": "^2.9.1"
   },
   "devDependencies": {
     "@angular/build": "^22.0.7",
